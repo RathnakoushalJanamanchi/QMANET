@@ -118,17 +118,6 @@ The model was developed and evaluated on:
 
 ---
 
-## Citation
-
-If you use this work, please cite:
-
-```
-Janamanchi Rathna Koushal. "Quantum-Enhanced Anomaly Detection in Surveillance Videos (QMANet)."
-Internship Report, NIT Warangal, under Dr. Ilaiah Kavati. 2024.
-```
-
----
-
 ## Acknowledgements
 
 - Dr. Ilaiah Kavati, NIT Warangal — for guidance and mentorship
